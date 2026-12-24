@@ -11,3 +11,4 @@ Daily practice and assignments from the Capgemini training.
 | Date | Branch | Work done | Issues faced |
 | --- | --- | --- | --- |
 | 23-12-2026 | feature/practice-problems | Practice programs | None |
+| 24-12-2026 | feature/programming-element | Level 1 practice programs | None |
