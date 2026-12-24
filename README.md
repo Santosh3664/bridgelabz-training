@@ -10,3 +10,4 @@ Daily practice and assignments from the Capgemini training.
 ## Daily log
 | Date | Branch | Work done | Issues faced |
 | --- | --- | --- | --- |
+| 23-12-2026 | feature/practice-problems | Practice programs | None |
